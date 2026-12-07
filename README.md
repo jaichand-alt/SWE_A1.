@@ -217,7 +217,7 @@ java -cp bin main.Main --cli
 
 ## 👤 Author & Contributor
 
-- **Team mates:** Gokkul K S, Mithun Shanjai C R, Jaichand K J
+- **Team mates:** Gokkul K S, Mithun Shanjai C R, Jaichand KJ
 - **GitHub:** [@gokkul-ks](https://github.com/gokkul-ks/SWE_A1)
 - **Project:** Software Engineering Mini-Project & OOP Lab Record Submission
 
